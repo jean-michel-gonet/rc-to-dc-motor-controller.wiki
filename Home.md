@@ -41,8 +41,10 @@ Calculations:
 - Bootstrapping capacitor:
 
 Components:
-- MOSFET:
-- Bootstrap diode:
+ * Inductance: https://ch.farnell.com/fr-CH/wurth-elektronik/744750530047/inductance-4-7uh-11-8a-20-radial/dp/2493151
+ * Rsense: My usual provider has no traversing resistor between 0.005Ω and 0.01Ω, so I choose the latter. It will limit my current at 7.2A, but this is still plenty - https://ch.farnell.com/fr-CH/wurth-elektronik/744750530047/inductance-4-7uh-11-8a-20-radial/dp/2493151
+ * MOSFET:
+ * Bootstrap diode:
 
 Connectors:
 - 2 poles:
