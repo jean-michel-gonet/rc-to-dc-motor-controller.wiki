@@ -1,3 +1,45 @@
+This is the journal I'm keeping while building this little project. I'm not writing it from top to bottom. Rather, I go up and down, refining my ideas as they become more mature. The point of having the journal is firstly to keep ideas clear in my messy head, because writing forces you to at least try to have a coherent discourse. It is also useful for future references to keep all drawings, parts id, photos and decision rationales in one place that wont disappear if I loose my computer. 
+
+# Objectives
+The main objective of this project is **to radio control Meccano contraptions with 6V to 12V dc motors and standard stuff that you can buy in any [RC model shop shop](https://duckduckgo.com/?q=rc+model+shop&t=ffab&atb=v153-3_p&iax=images&ia=images)**
+
+## Requirements
+Meccano builders are used to 12V batteries and DC motors controlled with electromechanical relays. In contrast, RC model standards are 5V radio receptors and PWM controlled servos. In consequence, the requirements are the following:
+ * Functional:
+   * Use a standard radio control transmitter and receiver.
+   * Accept indefinite and extensible number of channels.
+   * Mixing DC motors and servos.
+ * Non - functional:
+   * 12V to 5V DC to DC 5A current conversion - required to power the radio control receiver plus several several servos. Meccano parts are made of metal and are quite heavy, so servos will be in heavy duty.
+   * DC motor can consume up to 10Amp.
+   * The custom modules are the only non-standard parts. Any other accessory has to be easily acquired in a radio control or Meccano shop.
+
+# Core idea
+My first step in designing an electronic solution (or of any kind, actually) is to come up with the core idea, the 1 sheet sketch that for me represents what I'm trying to do:
+
+[A modular Radio Control to DC motor controller](../documentation/rc-to-dc-motor-controller-concept-v1.jpg)
+
+# Prototyping (P) Module
+
+The only task for the (P) module is to convert 12V DC into 5V DC (oh, and, say, would it be possible to work also with 6V?). This is called a step down dc to dc converter, and there are thousands of them in the internet. Why building one, then? Because we need a converter that is Meccano standard on one side, and radio control standard on the other side.
+
+So, custom converter it is. Still, we can use a [power switching regulator like the MAX16955](https://www.maximintegrated.com/en/products/power/switching-regulators/MAX16955.html) to simplify our design:
+
+Calculations:
+- Inductance:
+- Bootstrapping capacitor:
+
+Components:
+- MOSFET:
+- Bootstrap diode:
+
+Connectors:
+- 2 poles:
+- 3 poles:
+
+# Prototyping (C) Module
+
+
 # Initial notes:
 - Use BJT for small driver transistors. Here's why: https://oscarliang.com/bjt-vs-mosfet/
 - Possible MOSFET, if you dare to use SSC - 100A, 1.4V, 750µΩ rds, 1.16CHF:
