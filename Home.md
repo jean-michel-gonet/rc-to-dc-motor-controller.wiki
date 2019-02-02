@@ -34,11 +34,10 @@ Calculations:
    * Output current: 10A (yes, that's double than our specification, but this is only a prototype).
    * Frequency: 200kHz (it is the working frequency of the MAX16955)
    * Output voltage ripple: 2%
-   * Inductor Current Ripple: 30%
+   * Inductor Current Ripple: 30% (from MAX16955 specification, page 16 - _A good compromise between size and loss is a 30% peak-to-peak ripple current to average-current ratio_).
    * **Inductance value: 4.2µH**
  * Rsense: In page 17, the specification instructs to _Dimension Rsense so the maximum current (10A) induces a voltage of 72mV across Rsense_. That would be R = 72*10^-3 / 10 = 0.0072Ω. 
-._
-- Bootstrapping capacitor:
+ * Bootstrapping capacitor:
 
 Components:
  * Inductance: https://ch.farnell.com/fr-CH/wurth-elektronik/744750530047/inductance-4-7uh-11-8a-20-radial/dp/2493151
