@@ -48,7 +48,7 @@ Components:
 
 Connectors: Meccano builders seem to be fond of those green screw terminals. Their technical name is _PCB terminal block, Wave soldering, Screw connection with tension sleeve_:
 
-![PCB terminal block, Wave soldering, Screw connection with tension sleeve](https://ch.farnell.com/productimages/standard/fr_FR/3041440-40.jpg)
+![PCB terminal block, Wave soldering, Screw connection with tension sleeve](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/3041440-40.jpg)
 
  * 2 poles: https://ch.farnell.com/phoenix-contact/1729128/bornier-sur-ci-2v-5-08mm/dp/3041440
  * 3 poles: https://ch.farnell.com/camdenboss/ctbp0508-3/bornier-fil-a-carte-3-voies-16awg/dp/2668642
