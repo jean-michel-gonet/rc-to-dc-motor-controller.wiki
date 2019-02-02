@@ -28,7 +28,15 @@ So, custom converter it is. Still, we can use a [power switching regulator like 
 ![MAX16955: Typical Operating Circuit](https://www.maximintegrated.com/en/images/qv/7003.gif)
 
 Calculations:
-- Inductance:
+ * Inductance: To calculate the inductance value, we use this [online switching converter calculator](https://www.daycounter.com/Calculators/Switching-Converter-Calculator.phtml) with the following specifications:
+   * Input voltage: 12V
+   * Output voltage: 5V
+   * Output current: 10A (yes, that's double than our specification, but this is only a prototype).
+   * Frequency: 200kHz (it is the working frequency of the MAX16955)
+   * Output voltage ripple: 2%
+   * Inductor Current Ripple: 30%
+   * **Inductance value: 4.2µH**
+- Rsense:
 - Bootstrapping capacitor:
 
 Components:
