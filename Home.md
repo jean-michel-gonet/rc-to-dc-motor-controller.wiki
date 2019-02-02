@@ -28,7 +28,7 @@ So, custom converter it is. Still, we can use a [power switching regulator like 
 ![MAX16955: Typical Operating Circuit](https://www.maximintegrated.com/en/images/qv/7003.gif)
 
 Calculations:
- * Inductance: To calculate the inductance value, we use this [online switching converter calculator](https://www.daycounter.com/Calculators/Switching-Converter-Calculator.phtml) with the following specifications:
+ * Inductance: To calculate the inductance value, I used this [online switching converter calculator](https://www.daycounter.com/Calculators/Switching-Converter-Calculator.phtml) with the following specifications:
    * Input voltage: 12V
    * Output voltage: 5V
    * Output current: 10A (yes, that's double than our specification, but this is only a prototype).
@@ -36,13 +36,13 @@ Calculations:
    * Output voltage ripple: 2%
    * Inductor Current Ripple: 30% (from MAX16955 specification, page 16 - _A good compromise between size and loss is a 30% peak-to-peak ripple current to average-current ratio_).
    * **Inductance value: 4.2µH**
- * Rsense: In page 17, the specification instructs to _Dimension Rsense so the maximum current (10A) induces a voltage of 72mV across Rsense_. That would be R = 72*10^-3 / 10 = 0.0072Ω. 
- * Bootstrapping capacitor:
+ * Rsense: In page 17, the specification instructs to _Dimension Rsense so the maximum current (10A) induces a voltage of 72mV across Rsense_. That would be R = 72*10^-3 / 10 = 0.0072Ω. Power consumption will be of maximum 10A * 72mV = 0.72W.
+ * Bootstrapping capacitor: In page 21, _Ideally the bootstrap capacitance should be at least nine times the gate capacitance_. Well, then I need to choose a MOSFET N first.
 
 Components:
  * Inductance: https://ch.farnell.com/fr-CH/wurth-elektronik/744750530047/inductance-4-7uh-11-8a-20-radial/dp/2493151
  * Rsense: My usual provider has no traversing resistor between 0.005Ω and 0.01Ω, so I choose the latter. It will limit my current at 7.2A, but this is still plenty - https://ch.farnell.com/fr-CH/wurth-elektronik/744750530047/inductance-4-7uh-11-8a-20-radial/dp/2493151
- * MOSFET:
+ * MOSFET: 
  * Bootstrap diode:
 
 Connectors:
