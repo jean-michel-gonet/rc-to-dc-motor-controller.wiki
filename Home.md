@@ -25,6 +25,8 @@ The only task for the (P) module is to convert 12V DC into 5V DC (oh, and, say, 
 
 So, custom converter it is. Still, we can use a [power switching regulator like the MAX16955](https://www.maximintegrated.com/en/products/power/switching-regulators/MAX16955.html) to simplify our design:
 
+![MAX16955: Typical Operating Circuit](https://www.maximintegrated.com/en/images/qv/7003.gif)
+
 Calculations:
 - Inductance:
 - Bootstrapping capacitor:
