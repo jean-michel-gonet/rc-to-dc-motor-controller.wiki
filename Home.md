@@ -46,7 +46,9 @@ Components:
  * Bootstrap capacitor: The gate charge of the IRLB4813 is 86nC. The bootstrap capacitor should be 10x as big, so its value should be in the region of 1µC.
  * Bootstrap diode: Any small signal Schottky diode would do, for example the BAT48 - https://ch.farnell.com/fr-CH/stmicroelectronics/bat48/diode-schottky-petits-signaux/dp/9801472
 
-Connectors: Meccano builders are used to those green screw terminals. Their technical name is _PCB terminal block, Wave soldering, Screw connection with tension sleeve_:
+Connectors: Meccano builders seem to be fond of those green screw terminals. Their technical name is _PCB terminal block, Wave soldering, Screw connection with tension sleeve_:
+
+![PCB terminal block, Wave soldering, Screw connection with tension sleeve](https://ch.farnell.com/productimages/standard/fr_FR/3041440-40.jpg)
 
  * 2 poles: https://ch.farnell.com/phoenix-contact/1729128/bornier-sur-ci-2v-5-08mm/dp/3041440
  * 3 poles: https://ch.farnell.com/camdenboss/ctbp0508-3/bornier-fil-a-carte-3-voies-16awg/dp/2668642
