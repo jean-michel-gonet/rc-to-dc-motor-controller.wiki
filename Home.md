@@ -16,8 +16,8 @@ Meccano builders are used to 12V batteries and DC motors controlled with electro
 
 # Core idea
 My first step in designing an electronic solution (or of any kind, actually) is to come up with the core idea, the 1 sheet sketch that for me represents what I'm trying to do:
-
-![A modular Radio Control to DC motor controller](../documentation/rc-to-dc-motor-controller-concept-v1.jpg)
+![alt](lkñk)
+![A modular Radio Control to DC motor controller](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/rc-to-dc-motor-controller-concept-v1.jpg)
 
 # Prototyping (P) Module
 
