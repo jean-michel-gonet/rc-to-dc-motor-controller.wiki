@@ -36,7 +36,8 @@ Calculations:
    * Output voltage ripple: 2%
    * Inductor Current Ripple: 30%
    * **Inductance value: 4.2µH**
-- Rsense:
+ * Rsense: In page 17, the specification instructs to _Dimension Rsense so the maximum current (10A) induces a voltage of 72mV across Rsense_. That would be R = 72*10^-3 / 10 = 0.0072Ω. 
+._
 - Bootstrapping capacitor:
 
 Components:
