@@ -1,7 +1,7 @@
 This is the journal I'm keeping while building this little project. I'm not writing it from top to bottom. Rather, I go up and down, refining my ideas as they become more mature. The point of having the journal is firstly to keep ideas clear in my messy head, because writing forces you to at least try to have a coherent discourse. It is also useful for future references to keep all drawings, parts id, photos and decision rationales in one place that wont disappear if I loose my computer. 
 
 # Objectives
-The main objective of this project is **to radio control Meccano contraptions with 6V to 12V dc motors and standard stuff that you can buy in any [RC model shop shop](https://duckduckgo.com/?q=rc+model+shop&t=ffab&atb=v153-3_p&iax=images&ia=images)**
+The main objective of this project is **to radio control Meccano contraptions with 6V to 12V dc motors and standard stuff that you can buy in any [RC model shop](https://duckduckgo.com/?q=rc+model+shop&t=ffab&atb=v153-3_p&iax=images&ia=images)**
 
 ## Requirements
 Meccano builders are used to 12V batteries and DC motors controlled with electromechanical relays. In contrast, RC model standards are 5V radio receptors and PWM controlled servos. In consequence, the requirements are the following:
@@ -16,7 +16,7 @@ Meccano builders are used to 12V batteries and DC motors controlled with electro
 
 # Core idea
 My first step in designing an electronic solution (or of any kind, actually) is to come up with the core idea, the 1 sheet sketch that for me represents what I'm trying to do:
-![alt](lkñk)
+
 ![A modular Radio Control to DC motor controller](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/rc-to-dc-motor-controller-concept-v1.jpg)
 
 # Prototyping (P) Module
