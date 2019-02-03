@@ -19,6 +19,13 @@ My first step in designing an electronic solution (or of any kind, actually) is 
 
 ![A modular Radio Control to DC motor controller](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/rc-to-dc-motor-controller-concept-v1.jpg)
 
+# Technical stack
+I'm going to use the following technical stack:
+
+ * PIC from _Microchip_, because it happens to be the micro-controllers family I know best.
+ * Community edition of MPLabX from _Microchip_, because it is the logical consequence of using PIC microcontrollers.
+ * EasyEDA, because this is an open source project, and anyone can open an account there for free.
+
 # Prototyping (P) Module
 
 The only task for the (P) module is to convert 12V DC into 5V DC (oh, and, say, would it be possible to work also with 6V?). This is called a step down dc to dc converter, and there are thousands of them in the internet. Why building one, then? Because we need a converter that is Meccano standard on one side, and radio control standard on the other side.
