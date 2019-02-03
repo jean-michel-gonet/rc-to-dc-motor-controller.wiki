@@ -26,7 +26,7 @@ I'm going to use the following technical stack:
  * Community edition of MPLabX from _Microchip_, because it is the logical consequence of using PIC microcontrollers.
  * EasyEDA, because this is an open source project, and anyone can open an account there for free.
 
-# Prototyping (P) Module
+# Generic conception of (P) Module
 
 The only task for the (P) module is to convert 12V DC into 5V DC (oh, and, say, would it be possible to work also with 6V?). This is called a step down dc to dc converter, and there are thousands of them in the internet. Why building one, then? Because we need a converter that is Meccano standard on one side, and radio control standard on the other side.
 
@@ -60,6 +60,10 @@ Connectors: Meccano builders seem to be fond of those green screw terminals. The
  * 2 poles: https://ch.farnell.com/phoenix-contact/1729128/bornier-sur-ci-2v-5-08mm/dp/3041440
  * 3 poles: https://ch.farnell.com/camdenboss/ctbp0508-3/bornier-fil-a-carte-3-voies-16awg/dp/2668642
 
+# Prototype of (C) Module
+I'm just implementing the typical application proposed in page 1 of the MAX16955 datasheet.
+
+ 
 # Prototyping (C) Module
 
 
