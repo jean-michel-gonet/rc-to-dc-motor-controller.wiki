@@ -60,9 +60,17 @@ Connectors: Meccano builders seem to be fond of those green screw terminals. The
  * 2 poles: https://ch.farnell.com/phoenix-contact/1729128/bornier-sur-ci-2v-5-08mm/dp/3041440
  * 3 poles: https://ch.farnell.com/camdenboss/ctbp0508-3/bornier-fil-a-carte-3-voies-16awg/dp/2668642
 
-# Prototype of (C) Module
+For my prototype I'm using a [perfboard](https://en.wikipedia.org/wiki/Perfboard) with 2.54mm grid, but MAX16955 is only available in TSSOP16 package:
+ * This is my first attempt at SMB. I'm following this method: https://jeelabs.org/book/1513c/
+ * TSSOP16 to DIP16 adapter: https://ch.farnell.com/fr-CH/aries/lcqt-tssop16/adaptateur-ci-16-tssop-dip-2-54mm/dp/2476038
+ * Extra fine soldering tip: https://ch.farnell.com/ersa/0102pdlf02-sb/panne-conique-0-2mm/dp/1203966
+ * Bent tweezers (what is the difference between cheap and expensive ones?): https://ch.farnell.com/fr-CH/duratool/1pk-104t-f/pince-brucelle/dp/3127588
+ * Soldering flux: https://www.conrad.ch/fr/stylo-a-flux-de-brasage-stannol-x33s-07i-conditionnement-10-ml-f-sw-23-2509032.html
+
+# Prototype of (P) Module
 I'm just implementing the typical application proposed in page 1 of the MAX16955 datasheet.
 * I need to create a [new component](https://docs.easyeda.com/en/SchematicLib/SchLib-Create/index.html) for the MAX16955, as I can't find it in the libraries.
+
  
 # Prototyping (C) Module
 
