@@ -62,7 +62,7 @@ Connectors: Meccano builders seem to be fond of those green screw terminals. The
 
 # Prototype of (C) Module
 I'm just implementing the typical application proposed in page 1 of the MAX16955 datasheet.
-
+* I need to create a [new component](https://docs.easyeda.com/en/SchematicLib/SchLib-Create/index.html) for the MAX16955, as I can't find it in the libraries.
  
 # Prototyping (C) Module
 
