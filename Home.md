@@ -48,7 +48,7 @@ Calculations:
 
 Components:
  * Inductance: https://ch.farnell.com/fr-CH/wurth-elektronik/744750530047/inductance-4-7uh-11-8a-20-radial/dp/2493151
- * Rsense: My usual provider has no traversing resistor between 0.005Ω and 0.01Ω, so I choose the latter. It will limit my current at 7.2A, but this is still plenty (our requirement was 5A) - https://ch.farnell.com/fr-CH/wurth-elektronik/744750530047/inductance-4-7uh-11-8a-20-radial/dp/2493151
+ * Rsense: My usual provider has no traversing resistor between 0.005Ω and 0.01Ω, so I choose the latter. It will limit my current at 7.2A, but this is still plenty (our requirement was 5A) - https://ch.farnell.com/fr-CH/international-resistive/lob1-r010-flf/current-sense-resistor-0-01-ohm/dp/1499404
  * MOSFET: In low voltage applications, Rdson resistance is the primordial characteristic of the transistors. In prototyping I prefer traversing devices, so I settle for IRLB3813PBF because of its 0.001Ω (10 times less than the Rsense!): https://ch.farnell.com/fr-CH/infineon/irlb3813pbf/mosfet-n-ch-30v-190a-to220/dp/1740786
  * Bootstrap capacitor: The gate charge of the IRLB4813 is 86nC. The bootstrap capacitor should be 10x as big, so its value should be in the region of 1µC.
  * Bootstrap diode: Any small signal Schottky diode would do, for example the BAT48 - https://ch.farnell.com/fr-CH/stmicroelectronics/bat48/diode-schottky-petits-signaux/dp/9801472
