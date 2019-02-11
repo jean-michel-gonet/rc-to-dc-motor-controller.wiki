@@ -4,7 +4,7 @@ h1. The problem to solve:
 
 - N channel MOSFET are cheaper, stronger and can lead more current that their P channel MOSFET.
 - For a N channel MOSFET to open, the gate has to be at a higher voltage than the source.
-- But source voltage is very close to power voltage because, when turned on, a MOSFET has very little resistance between drain and source.
+- But source voltage is very close to power voltage because, when turned on, a MOSFET has very little resistance between drain and source. 
 - As a consequence, the gate voltage has to be above power voltage.
 
 This is what the bootstrap circuitry does - it pushes the gate voltage way above the power voltage.
@@ -12,3 +12,9 @@ This is what the bootstrap circuitry does - it pushes the gate voltage way above
 h1. The basic circuit
 
 h1. D
+
+h1. The high and low side driver
+
+Alternatively, if you don't want to compromise high speed with current loss, or you don't want to have too many components to place on your PCB, you can use an integrated circuit called _high and low side driver_:
+- https://ch.farnell.com/fr-CH/infineon/ir2301pbf/driver-de-mosfet-hi-low-side/dp/1023254
+
