@@ -11,7 +11,9 @@ This is what the bootstrap circuitry does - it pushes the gate voltage way above
 
 h1. The basic circuit
 
-h1. D
+h1. Sizing the components
+
+h1. Using a totem pole configuration
 
 h1. The high and low side driver
 
