@@ -16,5 +16,6 @@ h1. D
 h1. The high and low side driver
 
 Alternatively, if you don't want to compromise high speed with current loss, or you don't want to have too many components to place on your PCB, you can use an integrated circuit called _high and low side driver_:
-- https://ch.farnell.com/fr-CH/infineon/ir2301pbf/driver-de-mosfet-hi-low-side/dp/1023254
+- IR2301PBF - https://ch.farnell.com/fr-CH/infineon/ir2301pbf/driver-de-mosfet-hi-low-side/dp/1023254
+- L6385E - https://ch.farnell.com/fr-CH/stmicroelectronics/l6385e/driver-de-mosfet-igbt-600v-0-65a/dp/2311300
 
