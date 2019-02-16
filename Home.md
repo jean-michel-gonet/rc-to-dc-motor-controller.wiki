@@ -46,6 +46,31 @@ Calculations:
  * Rsense: In page 17, the specification instructs to _Dimension Rsense so the maximum current (10A) induces a voltage of 72mV across Rsense_. That would be R = 72*10^-3 / 10 = 0.0072Ω. Power consumption will be of maximum 10A * 72mV = 0.72W.
  * Bootstrapping capacitor: In page 21, _Ideally the bootstrap capacitance should be at least nine times the gate capacitance_. Well, then I need to choose a MOSFET N first.
 
+Compensation design (see page 19 of MAX16955 datasheet):
+* Fpmod: 
+  * Fpmod = 1 / (2*pi * Cout * Rload)
+  * Vload = 5V, Iload = 10A, Rload * Iload = Vload ==> Rload = 0.5Ω
+  * Cout = 220µF
+  * Therefore: Fpmod = 1446 Hz
+* Fc:
+  * The loop-gain crossover frequency (fC) should be set below 1/5 the switching frequency and much higher than Fpmod:
+  * Fc = 200kHz / 5 = 50kHz.
+  * 50Khz is 30x higher than Fpmd.
+* Fzmod: 
+  * Fzmod = 1 / (2*pi * esr * Cout)
+  * ESR (Equivalent series resistance of the capacitor):
+    * Choosing a capacitor: https://ch.farnell.com/fr-CH/rubycon/50zl220mefc10x16/condensateur-220-f-50v-20/dp/1144714
+    * According to datasheet: ESR = 0.042Ω
+  * Fzmod = 17225 Hz
+* Therefore: Fzmod < Fc
+* So:
+  * Rc = Vout * Fc / (gmea * Vfb * GAINmodfc * fzmod)
+  * gmea = 2500µs
+  * GAINmodfc = GAINmoddc * (Fpmod / Fzmod)
+  * GAINmoddc = 
+
+
+
 Components:
  * Inductance: https://ch.farnell.com/fr-CH/wurth-elektronik/744750530047/inductance-4-7uh-11-8a-20-radial/dp/2493151
  * Rsense: My usual provider has no traversing resistor between 0.005Ω and 0.01Ω, so I choose the latter. It will limit my current at 7.2A, but this is still plenty (our requirement was 5A) - https://ch.farnell.com/fr-CH/international-resistive/lob1-r010-flf/current-sense-resistor-0-01-ohm/dp/1499404
