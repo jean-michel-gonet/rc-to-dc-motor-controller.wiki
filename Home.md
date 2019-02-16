@@ -46,16 +46,30 @@ Calculations:
  * Rsense: In page 17, the specification instructs to _Dimension Rsense so the maximum current (10A) induces a voltage of 72mV across Rsense_. That would be R = 72*10^-3 / 10 = 0.0072Ω. Power consumption will be of maximum 10A * 72mV = 0.72W.
  * Bootstrapping capacitor: In page 21, _Ideally the bootstrap capacitance should be at least nine times the gate capacitance_. Well, then I need to choose a MOSFET N first.
 
+Components:
+ * Inductance: https://ch.farnell.com/fr-CH/wurth-elektronik/744750530047/inductance-4-7uh-11-8a-20-radial/dp/2493151
+ * Rsense: My usual provider has no traversing resistor between 0.005Ω and 0.01Ω, so I choose the latter. It will limit my current at 7.2A, but this is still plenty (our requirement was 5A) - https://ch.farnell.com/fr-CH/international-resistive/lob1-r010-flf/current-sense-resistor-0-01-ohm/dp/1499404
+ * MOSFET: In low voltage applications, Rdson resistance is the primordial characteristic of the transistors. In prototyping I prefer traversing devices, so I settle for IRLB3813PBF because of its 0.001Ω (10 times less than the Rsense!): https://ch.farnell.com/fr-CH/infineon/irlb3813pbf/mosfet-n-ch-30v-190a-to220/dp/1740786
+ * Bootstrap capacitor: The gate charge of the IRLB4813 is 86nC. The bootstrap capacitor should be 10x as big, so its value should be in the region of 1µC.
+ * Bootstrap diode: Any small signal Schottky diode would do, for example the BAT48 - https://ch.farnell.com/fr-CH/stmicroelectronics/bat48/diode-schottky-petits-signaux/dp/9801472
+
 Compensation design (see page 19 of MAX16955 datasheet):
+* Initial calculations: GAINmoddc ≈ gmc * Rload;
+  * gmc = 1 / (Avcs * Rdc)
+  * Rdc is the DC-resistance of the inductor or the  current-sense resistor in Ω: Rsense = 0.01Ω
+  * Avcs is  the  voltage gain of the current-sense amplifier and is typically 11V/V
+  * So: gmc = 1 / (11 * 0.01) = 9.09
+  * Vload = 5V, Iload = 10A, Rload * Iload = Vload ==> Rload = 0.5Ω
+  * Finally: GAINmoddc = 4.55
 * Fpmod: 
   * Fpmod = 1 / (2*pi * Cout * Rload)
-  * Vload = 5V, Iload = 10A, Rload * Iload = Vload ==> Rload = 0.5Ω
   * Cout = 220µF
+  * Rload we calculated before as 0.5Ω
   * Therefore: Fpmod = 1446 Hz
 * Fc:
   * The loop-gain crossover frequency (fC) should be set below 1/5 the switching frequency and much higher than Fpmod:
   * Fc = 200kHz / 5 = 50kHz.
-  * 50Khz is 30x higher than Fpmd.
+  * 50Khz is 30x higher than Fpmod.
 * Fzmod: 
   * Fzmod = 1 / (2*pi * esr * Cout)
   * ESR (Equivalent series resistance of the capacitor):
@@ -67,16 +81,12 @@ Compensation design (see page 19 of MAX16955 datasheet):
   * Rc = Vout * Fc / (gmea * Vfb * GAINmodfc * fzmod)
   * gmea = 2500µs
   * GAINmodfc = GAINmoddc * (Fpmod / Fzmod)
-  * GAINmoddc = 
+  * GAINmodfc = 4.55 * (1446 / 17225) = 0.38
+  * Vfb = 1V typical
+  * Rc = 5 * 50*10^3 / (2500*10^-6 * 1 * 0.38 * 17225) = 15.2kΩ
+  * Cc = 1 / (2*pi * Fpmod * Rc) = 1 / (2*pi * 1446 * 15.2*10^3) = 7.2nF
+  * Cf = 1 / (2*pi * Fzmod * Rc) = 1 / (2*pi * 17225 * 15.2*10^3) = 607pF
 
-
-
-Components:
- * Inductance: https://ch.farnell.com/fr-CH/wurth-elektronik/744750530047/inductance-4-7uh-11-8a-20-radial/dp/2493151
- * Rsense: My usual provider has no traversing resistor between 0.005Ω and 0.01Ω, so I choose the latter. It will limit my current at 7.2A, but this is still plenty (our requirement was 5A) - https://ch.farnell.com/fr-CH/international-resistive/lob1-r010-flf/current-sense-resistor-0-01-ohm/dp/1499404
- * MOSFET: In low voltage applications, Rdson resistance is the primordial characteristic of the transistors. In prototyping I prefer traversing devices, so I settle for IRLB3813PBF because of its 0.001Ω (10 times less than the Rsense!): https://ch.farnell.com/fr-CH/infineon/irlb3813pbf/mosfet-n-ch-30v-190a-to220/dp/1740786
- * Bootstrap capacitor: The gate charge of the IRLB4813 is 86nC. The bootstrap capacitor should be 10x as big, so its value should be in the region of 1µC.
- * Bootstrap diode: Any small signal Schottky diode would do, for example the BAT48 - https://ch.farnell.com/fr-CH/stmicroelectronics/bat48/diode-schottky-petits-signaux/dp/9801472
 
 Connectors: Meccano builders seem to be fond of those green screw terminals. Their technical name is _PCB terminal block, Wave soldering, Screw connection with tension sleeve_:
 
