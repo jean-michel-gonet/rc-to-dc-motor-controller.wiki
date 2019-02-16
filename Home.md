@@ -87,6 +87,7 @@ Compensation design (see page 19 of MAX16955 datasheet):
   * Cc = 1 / (2*pi * Fpmod * Rc) = 1 / (2*pi * 1446 * 15.2*10^3) = 7.2nF
   * Cf = 1 / (2*pi * Fzmod * Rc) = 1 / (2*pi * 17225 * 15.2*10^3) = 607pF
 
+I would be extremely worried of the above calculations because I have no real understanding of them. Fortunately, _Maxim_ provides an [Evaluation Kit for the MAX16955](https://www.maximintegrated.com/en/products/power/switching-regulators/MAX16955EVKIT.html), and the public datasheet shows the schematics in page 4. The _Rc_ and _Cc_ values are very close to my own results, and I'm going to trust myself for the optional Cf. 
 
 Connectors: Meccano builders seem to be fond of those green screw terminals. Their technical name is _PCB terminal block, Wave soldering, Screw connection with tension sleeve_:
 
