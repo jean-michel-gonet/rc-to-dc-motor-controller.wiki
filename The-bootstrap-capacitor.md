@@ -2,7 +2,9 @@ Bootstrap capacitor is a technique to bring enough voltage to the gate of a MOSF
 
 # The problem to solve:
 
-Let’s take a [Buck converter](https://en.m.wikipedia.org/wiki/Buck_converter) as running example. The ideal circuit is fairly simple:
+Let’s take a [Buck converter](https://en.m.wikipedia.org/wiki/Buck_converter) as running example. This is a near-ideal circuit based on a N channel MOSFET:
+
+![Bootstrap capacitor example with Buck dc-to-dc converter and a MOSFET-N](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/bootstrap-capacitor-buck-dc-to-dc-converter-mosfet-n.png)
 
 MOSFET transistors are commonly used as a switch because when they’re on their resistance, _Rds(on)_, is very low. And, among those, the N channel MOFET are preferred over P channel because they are cheaper, stronger and can lead more current.
 
