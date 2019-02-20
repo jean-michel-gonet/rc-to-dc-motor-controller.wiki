@@ -14,7 +14,9 @@ The catch is that, for a N channel MOSFET to open, the gate has to be at a highe
 
 This is what the bootstrap circuitry does - it pushes the gate voltage way above the power voltage.
 
-h1. The basic circuit
+# The basic circuit
+
+![Bootstrap capacitor example with buck dc-to-dc converter MOSFET-N - how it works](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/bootstrap-capacitor-buck-dc-to-dc-converter-mosfet-n-how-it-works.png)
 
 h1. Sizing the components
 
