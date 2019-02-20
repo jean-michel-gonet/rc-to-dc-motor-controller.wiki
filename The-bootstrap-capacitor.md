@@ -18,7 +18,7 @@ This is what the bootstrap circuitry does - it pushes the gate voltage way above
 
 I'm borrowing this brilliant explanation from «[Electronics Stackexchange - mosfet bootstrap explained](https://electronics.stackexchange.com/questions/242243/mosfet-bootstrap-explained)» :
 
-> How it works is simple. If we consider the capacitor initially charges at 5V through the diode and then never discharges more than a fraction of a volt (if it's not the case, it means it is not appropriately sized), there is always a ~Vcc potential difference across the capacitor, thus between the MOSFET source and the higher transistor's collector, right?
+> If we consider the capacitor initially charges at Vcc through the diode and then never discharges more than a fraction of a volt (if it's not the case, it means it is not appropriately sized), there is always a ~Vcc potential difference across the capacitor, thus between the MOSFET source and the higher transistor's collector, right?
 
 > So when the higher transistor goes on, this Vcc voltage is propagated through the gate, and there will be a Vcc potential difference between gate and source. The MOSFET starts conducting.
 
@@ -31,7 +31,20 @@ Only the drawing is mine:
 ![Bootstrap capacitor example with buck dc-to-dc converter MOSFET-N - how it works](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/bootstrap-capacitor-buck-dc-to-dc-converter-mosfet-n-how-it-works.png)
 
 # An example
-This is the simplest example I can come with to use the 
+In this example we build a gate driver with a small resistor to connect the bootstrap capacitor to the MOSFET’s gate, and a BJT transistor to discharge the gate:
+* When the control signal goes high, the BJT lets pass current and the gate voltage drops to near zero.
+* When the control signal goes low, the BJT stops conducting and the gate goes high charged by the bootstrap capacitor.
+
+As explained above, the bootstrap capacitor keeps a potential difference of approximately Vcc because he has either no path to discharge (when control signal is low) or is fed by the bootstrap diode.
+
+This is the result of the simulation:
+
+This driver circuit has the advantage of being simple, but it has three main drawbacks:
+* The control signal is inverted; the MOSFET is conducting when the control signal goes low. This alone would not be a major inconvenience, because it is fairly easy to adapt the generation of control signal.
+* To switch off the MOSFET, the BJT creates a voltage by letting a current to traverse the driver resistance. As the driver resistance has to be as small as possible (see below), the current is not negligible.
+* To switch on the MOSFET, the BJT cuts the current and the bootstrap capacitor charges the gate capacitor through the small resistance. The smaller the resistance, the quicker the switch, and the higher frequency is achievable.
+
+To correctly size this circuit, one has to make a compromise between current consumed when gate is turned off, and maximum frequency.
 
 h1. Using a totem pole configuration
 
