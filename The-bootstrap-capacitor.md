@@ -14,11 +14,24 @@ The catch is that, for a N channel MOSFET to open, the gate has to be at a highe
 
 This is what the bootstrap circuitry does - it pushes the gate voltage way above the power voltage.
 
-# The basic circuit
+# How it works
+
+I'm borrowing this brilliant explanation from «[Electronics Stackexchange - mosfet bootstrap explained](https://electronics.stackexchange.com/questions/242243/mosfet-bootstrap-explained)» :
+
+> How it works is simple. If we consider the capacitor initially charges at 5V through the diode and then never discharges more than a fraction of a volt (if it's not the case, it means it is not appropriately sized), there is always a ~Vcc potential difference across the capacitor, thus between the MOSFET source and the higher transistor's collector, right?
+
+> So when the higher transistor goes on, this Vcc voltage is propagated through the gate, and there will be a Vcc potential difference between gate and source. The MOSFET starts conducting.
+
+> The MOSFET source will then go up quickly, but the gate will follow, because of the capacitor. So there is still the Vcc potential difference between gate and source, and the MOSFET still conducts. The source and gate voltages are actually "linked" by this capacitor, although most of the circuit is "floating" (referenced on the output voltage).
+
+> Note that if the output stays high for too long, the capacitor will discharge too much because of the gate leakage. At some point, the MOSFET may stop conducting. But if the input changes state before this, the output (and source pin) will go down and the capacitor will charge again through the diode, and we can start over.
+
+Only the drawing is mine:
 
 ![Bootstrap capacitor example with buck dc-to-dc converter MOSFET-N - how it works](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/bootstrap-capacitor-buck-dc-to-dc-converter-mosfet-n-how-it-works.png)
 
-h1. Sizing the components
+# An example
+This is the simplest example I can come with to use the 
 
 h1. Using a totem pole configuration
 
