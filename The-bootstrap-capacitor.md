@@ -10,6 +10,8 @@ MOSFET transistors are commonly used as a switch because when they’re on their
 
 The catch is that, for a N channel MOSFET to open, the gate has to be at a higher voltage than the source. But source voltage is very close to power voltage because, when turned on, a MOSFET has very little resistance between drain and source. As a consequence, the gate voltage has to be above power voltage.
 
+![Bootstrap capacitor example with Buck dc-to-dc converter and a MOSFET-N - The voltage of the gate has to be higher than the source](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/bootstrap-capacitor-buck-dc-to-dc-converter-mosfet-n-high-side.png)
+
 This is what the bootstrap circuitry does - it pushes the gate voltage way above the power voltage.
 
 h1. The basic circuit
