@@ -35,6 +35,10 @@ In this example we build a gate driver with a small resistor to connect the boot
 * When the control signal goes high, the BJT lets pass current and the gate voltage drops to near zero.
 * When the control signal goes low, the BJT stops conducting and the gate goes high charged by the bootstrap capacitor.
 
+![Bootstrap capacitor example with Buck dc-to-dc converter using a BJT to drive high side MOSFET-N](https://github.com/jean-michel-gonet/rc-to-dc-motor-controller/blob/master/documentation/bootstrap-capacitor-buck-dc-to-dc-converter-mosfet-n-schematic-with-bjt-high-side-driver.png)
+
+You can play around with online version here: [https://easyeda.com/jmgonet/h-bridge](https://easyeda.com/jmgonet/h-bridge)
+
 As explained above, the bootstrap capacitor keeps a potential difference of approximately Vcc because he has either no path to discharge (when control signal is low) or is fed by the bootstrap diode.
 
 This is the result of the simulation:
