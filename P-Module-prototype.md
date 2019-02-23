@@ -98,6 +98,7 @@ I'm just implementing the typical application proposed in page 1 of the MAX16955
 ![commutation DC to DC converter with MAX16955](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/max16955-dc-to-dc-converter-buck-schematic.png)
 
 This is my BOM:
+
 |  Ref | Package | Q. | Manuf. Reference | Manufacturer | Provider | P. Ref | Source | Price (CHF)|
 | Q1, Q2 |TO-220AB | 2 | IRLB3813PBF | Infineon | Element14 | 1740786 | Stock | 1,540 |
 |C1      |CAPACITOR 5.08MM | 1 | MCMLR50V105KX7R | MULTICOMP | Element14 | 2112947 | Stock | 0,606 |
