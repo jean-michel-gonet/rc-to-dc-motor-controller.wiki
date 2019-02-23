@@ -94,3 +94,5 @@ For my prototype I'm using a [perfboard](https://en.wikipedia.org/wiki/Perfboard
 # Prototype of (P) Module
 I'm just implementing the typical application proposed in page 1 of the MAX16955 datasheet.
 * I need to create a [new component](https://docs.easyeda.com/en/SchematicLib/SchLib-Create/index.html) for the MAX16955, as I can't find it in the libraries.
+
+![commutation DC to DC converter with MAX16955](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/max16955-dc-to-dc-converter-buck-schematic.png)
