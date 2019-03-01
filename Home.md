@@ -28,6 +28,20 @@ I'm going to use the following technical stack:
 
 [DC to DC converter with max16955 schematic](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/max16955-dc-to-dc-converter-buck-schematic.png)
 
+# Using EasyEDA
+
+By using EasyEDA I want to check two points:
+
+ * How it is to work with, given that it is a free tool. I'm comparing it with Proteus, which is my usual EDA.
+ * Is it doable, for a private, to order a small quantity of assembled circuits. 
+
+Until now I've always assembled circuits myself, but I'm using [through-hole components](https://en.wikipedia.org/wiki/Through-hole_technology). My circuits are big and heavy, not really suited to put onboard of plane and car models. I would like to make much smaller circuits with (surface mount technology)[https://en.wikipedia.org/wiki/Surface-mount_technology], but I'm afraid I won't enjoy the process. By using EasyEDA, I expect the assembly circuit to be easier to order, and consequently cheaper. 
+
+## How is it to work with EasyEDA
+
+Well, EasyEDA is incredibly good... to be a free tool. If you don't have any other tool, use it. It works very well, and does all the basics. Its interface has some non-intuitive traps, but all EDA have those. It is totally possible to work with to draw the schematic and the PCB. And, if you're stuck somewhere, you can use the forum. The company pays guys to answer questions there, so you will be helped in a day or less.
+
+About simulation... well, EasyEDA does simulate. It is not its strongest suit, but it works. 
 
 # Prototyping
 I've prototyped each module separately:
