@@ -98,6 +98,7 @@ I'm just implementing the typical application proposed in page 1 of the MAX16955
 ![commutation DC to DC converter with MAX16955](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/max16955-dc-to-dc-converter-buck-schematic.png)
 
 This is my BOM:
+
 |Ref    | Q. | Manuf. Reference   | Price (CHF) | Cost  |
 |-------|----|------------------  |-------------|-------|
 |Q1, Q2 | 2  | IRLB3813PBF        |       1,540 | 3,080 |
