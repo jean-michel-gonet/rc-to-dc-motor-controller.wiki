@@ -98,23 +98,22 @@ I'm just implementing the typical application proposed in page 1 of the MAX16955
 ![commutation DC to DC converter with MAX16955](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/max16955-dc-to-dc-converter-buck-schematic.png)
 
 This is my BOM:
-
-|  Ref | Package | Q. | Manuf. Reference | Manufacturer | Provider | P. Ref | Source | Price (CHF)|
-|------|---------|----|------------------|--------------|----------|--------|--------|------------|
-| Q1, Q2 |TO-220AB | 2 | IRLB3813PBF | Infineon | Element14 | 1740786 | Stock | 1,540 |
-|C1      |CAPACITOR 5.08MM | 1 | MCMLR50V105KX7R | MULTICOMP | Element14 | 2112947 | Stock | 0,606 |
-|L1      |WE-FAMI-12MM | 1 | 744750530047 | WURTH ELEKTRONIK | Element14 | 2493151 | Order | 2,600 |
-|RSENSE  | AXIAL-0.5 | 1 | LOB1 R010 FLF | TT ELECTRONICS / INTERNATIONAL RESISTIVE | Element14 | 1499404 | Stock | 1,570 |
-|C2      | CAP-D10.0XF5.0 | 1 | 50ZL220MEFC10X16 | Rubycon | Element14 | 1144714 | Stock | 0,653 |
-|J1      | TERMINAL_BLOCK_2P_5 | 1 | 1729128 | PHOENIX CONTACT | Element14 | 3041440 | Order | 0,663 |
-|J2      | TERMINAL_BLOCK_3P_5 | 1 | CTBP0508/3 | CAMDENBOSS | Element14 | 2668642 | Order | 0,808 |
-|C3      | CAPACITOR 5.08MM | 1 | K104K20X7RH5TH5 | Vishay | Element14 | 2860098 | Stock | 0,268 |
-|RC      | AXIAL-0.3 | 1 | MCMF0W4DF1542A50 | multicomp | Element14 | 1563100 | Stock | 0,139 |
-|CC | CAPACITOR 5.08MM | 1 | C315C682K1R5TA7303 | Kemet | Element14 | 2575973 | Order | 0,497 |
-|CF | CAPACITOR 5.08MM | 1 | SR211A681JAR | AVX | Element14 | 1100511 | Order | 0,480 |
-|LED1 | LED 3MM | 1 | 521-9215F | Dialight | Element14 | 1364249 | Stock | 1,430 |
-|R3 | AXIAL-0.3 | 1 | MCF 0.5W 1K | Multicomp | Element14 | 9338365 | Stock | 0,040 |
-|U1 | TSSOP16 | 1 | MAX16955AUE/V+ | Maxim | Element14 | 2514219 | Order | 6,090 |
-| | DIP-16 | 1 | LCQT-TSSOP16 | Aries | Element14 | 2476038 | Order | 7,520 |
-|R4 | AXIAL-0.3 | 1 | MF25 220K | Multicomp | Element14 | 9341552 | Stock | 0,040 |
-|   |  |  |  |  |  |  | Total | 24,945 |
+|Ref    | Q. | Manuf. Reference   | Price (CHF) | Cost  |
+|-------|----|------------------  |-------------|-------|
+|Q1, Q2 | 2  | IRLB3813PBF        |       1,540 | 3,080 |
+|C1     | 1  | MCMLR50V105KX7R    |       0,606 | 0,606 |
+|L1     | 1  | 744750530047       |       2,600 | 2,600 |
+|RSENSE | 1  | LOB1 R010 FLF      |       1,570 | 1,570 |
+|C2     | 1  | 50ZL220MEFC10X16   |       0,653 | 0,653 |
+|J1     | 1  | 1729128            |       0,663 | 0,663 |
+|J2     | 1  | CTBP0508/3         |       0,808 | 0,808 |
+|C3     | 1  | K104K20X7RH5TH5    |       0,268 | 0,268 |
+|RC     | 1  | MCMF0W4DF1542A50   |       0,139 | 0,139 |
+|CC     | 1  | C315C682K1R5TA7303 |       0,497 | 0,497 |
+|CF     | 1  | SR211A681JAR       |       0,480 | 0,480 |
+|LED1   | 1  | 521-9215F          |       1,430 | 1,430 |
+|R3     | 1  | MCF 0.5W 1K        |       0,040 | 0,040 |
+|U1     | 1  | MAX16955AUE/V+     |       6,090 | 6,090 |
+|       | 1  | LCQT-TSSOP16       |       7,520 | 7,520 |
+|R4     | 1  | MF25 220K          |       0,040 | 0,040 |
+|       |    |                    |  Total Cost | 26,485|
