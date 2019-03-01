@@ -28,6 +28,13 @@ I'm going to use the following technical stack:
 
 [DC to DC converter with max16955 schematic](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/max16955-dc-to-dc-converter-buck-schematic.png)
 
+
+# Prototyping
+I've prototyped each module separately:
+
+* [The P Module prototype](P-Module-prototype)
+* [The C Module prototype](C-Module-Prototype)
+
 668642
 
 # Initial notes:
