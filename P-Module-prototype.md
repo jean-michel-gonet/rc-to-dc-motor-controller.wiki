@@ -100,6 +100,7 @@ I'm just implementing the typical application proposed in page 1 of the MAX16955
 This is my BOM:
 
 |  Ref | Package | Q. | Manuf. Reference | Manufacturer | Provider | P. Ref | Source | Price (CHF)|
+|------|---------|----|------------------|--------------|----------|--------|--------|------------|
 | Q1, Q2 |TO-220AB | 2 | IRLB3813PBF | Infineon | Element14 | 1740786 | Stock | 1,540 |
 |C1      |CAPACITOR 5.08MM | 1 | MCMLR50V105KX7R | MULTICOMP | Element14 | 2112947 | Stock | 0,606 |
 |L1      |WE-FAMI-12MM | 1 | 744750530047 | WURTH ELEKTRONIK | Element14 | 2493151 | Order | 2,600 |
