@@ -35,7 +35,7 @@ By using EasyEDA I want to check two points:
  * How it is to work with, given that it is a free tool. I'm comparing it with Proteus, which is my usual EDA.
  * Is it doable, for a private, to order a small quantity of assembled circuits. 
 
-Until now I've always assembled circuits myself, but I'm using [through-hole components](https://en.wikipedia.org/wiki/Through-hole_technology). My circuits are big and heavy, not really suited to put onboard of plane and car models. I would like to make much smaller circuits with (surface mount technology)[https://en.wikipedia.org/wiki/Surface-mount_technology], but I'm afraid I won't enjoy the process. By using EasyEDA, I expect the assembly circuit to be easier to order, and consequently cheaper. 
+Until now I've always assembled circuits myself, but I'm using [through-hole components](https://en.wikipedia.org/wiki/Through-hole_technology). My circuits are big and heavy, not really suited to put onboard of plane and car models. I would like to make much smaller circuits with [surface mount technology](https://en.wikipedia.org/wiki/Surface-mount_technology), but I'm afraid I won't enjoy the process. By using EasyEDA, I expect the assembly circuit to be easier to order, and consequently cheaper. 
 
 ## How is it to work with EasyEDA
 
