@@ -1,7 +1,12 @@
+# The schematic
 
-Micro-controller: PIC18F25K22, because I know it well.
-High and low side driver: 
+# The PCB
 
+This PCB is meant to be a help to build the prototype on a [perfboard](https://en.wikipedia.org/wiki/Perfboard), all with 2.54mm (100 mil, meaning 100 milli-inches) through-hole components, so I'm using a grid of that size, and allow some room between the components:
+
+![pic18f26k22 rc pwm decoder and dc motor controller pcb](https://raw.githubusercontent.com/jean-michel-gonet/rc-to-dc-motor-controller/master/documentation/pic18f26k22-rc-pwm-decoder-and-dc-motor-controller-pcb.png)
+
+I print it on a A4 sheet of paper, which I'm then using as guide to place the components and wiring:
 
 Connectors:
 * The RC receiver is connected to the (C) module via a standard servo extension cable like this one: https://www.amazon.com/RCmall-Servo-Extension-Cable-Futaba/dp/B01MQPCLPT. 
