@@ -8,6 +8,16 @@ This PCB is meant to be a help to build the prototype on a [perfboard](https://e
 
 I print it on a A4 sheet of paper, which I'm then using as guide to place the components and wiring:
 
+I don't build the whole thing at once:
+* I first solder in place the big connectors:
+  * The 2-poles and 3-poles terminal blocks
+  * The ICD connector.
+  * The radio control receiver connector.
+* Then I place the microcontroller, using a DIP-28 socket.
+* Then I wire the minimum to perform a _hello world_ to the microcontroller
+
+
+
 Connectors:
 * The RC receiver is connected to the (C) module via a standard servo extension cable like this one: https://www.amazon.com/RCmall-Servo-Extension-Cable-Futaba/dp/B01MQPCLPT. 
   * To plug the servo extension cable I'm going to use a Molex 3 poles, right angle header: https://ch.farnell.com/fr-CH/molex/90121-0763/connect-header-3-voies-1-rangee/dp/9733450
