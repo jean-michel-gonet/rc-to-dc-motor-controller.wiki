@@ -91,6 +91,8 @@ For my prototype I'm using a [perfboard](https://en.wikipedia.org/wiki/Perfboard
  * Bent tweezers (what is the difference between cheap and expensive ones?): https://ch.farnell.com/fr-CH/duratool/1pk-104t-f/pince-brucelle/dp/3127588
  * Soldering flux: https://www.conrad.ch/fr/stylo-a-flux-de-brasage-stannol-x33s-07i-conditionnement-10-ml-f-sw-23-2509032.html
 
+In the end, I preferred this method: https://youtu.be/PUFCDh9BxQU, using the default normal 2mm tip that comes with the ERSA i-con nano.
+
 # Prototype of (P) Module
 I'm just implementing the typical application proposed in page 1 of the MAX16955 datasheet.
 * I need to create a [new component](https://docs.easyeda.com/en/SchematicLib/SchLib-Create/index.html) for the MAX16955, as I can't find it in the libraries.
