@@ -1,0 +1,18 @@
+# Compensation circuit
+
+- fp0 = 1 / (2 * pi * sqrt(L * Cout))
+  - L = 4.7 uH
+  - Cout = 220µF
+  - fp0 = 4974Hz = 5kHz
+- fz0 = 1 / (2 * pi * ESR * Cout)
+  - ESR = 0.042Ω (According to datasheet of https://ch.farnell.com/fr-CH/rubycon/50zl220mefc10x16/condensateur-220-f-50v-20/dp/1144714)
+  - fz0 = 17225Hz
+- fs = 300 kHz (Switching frequency for the NCP3020A)
+- f0 - The main loop zero crossover frequency f0 can be chosen to be 1/10 − 1/5 of the switching frequency
+  - Switching frequency: 300 kHz
+  - f0 = fs / 6 = 50 kHz
+
+Therefore: fp0 < fz0 < f0 < fs/2, so we choose compensation of Type II, recommended for Electrolytic capacitor.
+
+
+
