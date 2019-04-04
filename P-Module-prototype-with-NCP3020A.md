@@ -1,4 +1,5 @@
 # Compensation circuit
+See datasheet: https://www.onsemi.com/pub/Collateral/NCP3020-D.PDF
 
 - fp0 = 1 / (2 * pi * sqrt(L * Cout))
   - L = 4.7 uH
@@ -13,6 +14,9 @@
   - f0 = fs / 6 = 50 kHz
 
 Therefore: fp0 < fz0 < f0 < fs/2, so we choose compensation of Type II, recommended for Electrolytic capacitor.
+- Vramp = 1.5V (Ramp−Amplitude Voltage, page 4)
+- Gm : 1.4 (Transconductance, page 4)
+- Vref: 0.6V
 
-
+- Rc1 = (2 * pi * f0 * L * Vramp * Vout) / (ESR * Vin * Vref * gm)
 
