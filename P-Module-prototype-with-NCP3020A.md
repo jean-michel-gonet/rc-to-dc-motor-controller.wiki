@@ -21,3 +21,13 @@ Therefore: fp0 < fz0 < f0 < fs/2, so we choose compensation of Type II, recommen
 
 - Rc1 = (2 * pi * f0 * L * Vramp * Vout) / (ESR * Vin * Vref * gm)
 
+# Current limit
+In NCP3020, the current limit works by comparing:
+- The Voltage reference ``Viref``, taken from injecting a 13µA current through the ``Riset`` resistor.
+- The voltage drop between drain and source of the high side transistor.
+
+We're using a IRLB3813 transistor:
+- ``RDS(on)`` resistance between drain and source is 1.6mΩ:
+- We want to limit the current to 10A.
+- Drain to Source voltage drop is: 16mV
+- 13µA * Riset = 8mA ==> Riset = 1230Ω
