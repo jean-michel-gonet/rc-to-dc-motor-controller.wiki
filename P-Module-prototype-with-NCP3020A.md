@@ -5,6 +5,7 @@ See datasheet: https://www.onsemi.com/pub/Collateral/NCP3020-D.PDF
   - L = 4.7 uH
   - Cout = 220µF
   - fp0 = 4974Hz = 5kHz
+  - (If Cout = 470µF + 22µF + 22µF = 514µF, then fp0 = 3864Hz)
 - fz0 = 1 / (2 * pi * ESR * Cout)
   - ESR = 0.042Ω (According to datasheet of https://ch.farnell.com/fr-CH/rubycon/50zl220mefc10x16/condensateur-220-f-50v-20/dp/1144714)
   - fz0 = 17225Hz
