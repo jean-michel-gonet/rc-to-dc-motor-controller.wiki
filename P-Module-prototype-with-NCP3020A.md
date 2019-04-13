@@ -33,6 +33,7 @@ We're using a IRLB3813 transistor:
 - 13µA * Riset = 8mA ==> Riset = 1230Ω
 
 # Inductance footprint
+According to https://www.pcb-3d.com/tutorials/how-to-calculate-pth-hole-and-pad-diameter-sizes-according-to-ipc-7251-ipc-2222-and-ipc-2221-standards/:
 
 - SBC6-4R7-802
 - https://content.kemet.com/datasheets/KEM_L9007_SBC.pdf
