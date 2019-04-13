@@ -31,3 +31,11 @@ We're using a IRLB3813 transistor:
 - We want to limit the current to 10A.
 - Drain to Source voltage drop is: 16mV
 - 13µA * Riset = 8mA ==> Riset = 1230Ω
+
+# Inductance footprint
+
+- SBC6-4R7-802
+- https://content.kemet.com/datasheets/KEM_L9007_SBC.pdf
+- Maximum lead diameter: 1.2mm
+- Minumum Hole diameter: Maximum Lead Diameter + 0.25mm (for Level A of IPC-2222) = 1.45 mm
+- Pad diameter: Minimum Hole Size + 0.1mm + 0.60mm (for Level A of IPC-2221) = 2.15mm
